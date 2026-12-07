@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.a9f3ac40.css",
-    "main.js": "/static/js/main.a13ebe0c.js",
-    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.dcef2f69dbd5989a2e69.woff2",
-    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.41062caea457897b1d3b.woff2",
-    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.fa2e58edfd73d8341e07.woff2",
-    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.2129bf071a83c1d49732.woff2",
-    "index.html": "/index.html",
-    "main.a9f3ac40.css.map": "/static/css/main.a9f3ac40.css.map",
-    "main.a13ebe0c.js.map": "/static/js/main.a13ebe0c.js.map"
+    "main.css": "/hanatourfrontend/static/css/main.3457727d.css",
+    "main.js": "/hanatourfrontend/static/js/main.eecd3fab.js",
+    "static/media/fa-solid-900.woff2": "/hanatourfrontend/static/media/fa-solid-900.dcef2f69dbd5989a2e69.woff2",
+    "static/media/fa-brands-400.woff2": "/hanatourfrontend/static/media/fa-brands-400.41062caea457897b1d3b.woff2",
+    "static/media/fa-regular-400.woff2": "/hanatourfrontend/static/media/fa-regular-400.fa2e58edfd73d8341e07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/hanatourfrontend/static/media/fa-v4compatibility.2129bf071a83c1d49732.woff2",
+    "index.html": "/hanatourfrontend/index.html",
+    "main.3457727d.css.map": "/hanatourfrontend/static/css/main.3457727d.css.map",
+    "main.eecd3fab.js.map": "/hanatourfrontend/static/js/main.eecd3fab.js.map"
   },
   "entrypoints": [
-    "static/css/main.a9f3ac40.css",
-    "static/js/main.a13ebe0c.js"
+    "static/css/main.3457727d.css",
+    "static/js/main.eecd3fab.js"
   ]
 }
